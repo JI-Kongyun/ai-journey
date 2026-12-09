@@ -1,3 +1,5 @@
-git add -A
-git commit -m "docs:建立学习日志"
-git log --oneline
+这文件是干嘛的？
+好像是一个1个笔记，那随便记录两条
+
+· 命令与参数之间的空格是分隔符，少了会被当成一个整体
+· Git能识别 rename，改名不会丢历史
